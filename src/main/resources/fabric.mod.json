@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "arcane_tomes",
+	"version": "${version}",
+	"name": "Arcane Tomes",
+	"description": "Новые чары для предметов в виде зачарованных книг: Автоплавка, Жилорез, Магнетизм, Кровопийца, Прыгучесть и Быстрый клинок.",
+	"authors": [
+		"Arcane Tomes"
+	],
+	"license": "MIT",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.arcane.tomes.ArcaneTomes"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

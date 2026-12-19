@@ -1,0 +1,18 @@
+{
+	"description": {
+		"translate": "enchantment.arcane_tomes.magnet"
+	},
+	"supported_items": "#minecraft:enchantable/armor",
+	"weight": 3,
+	"max_level": 2,
+	"min_cost": {
+		"base": 15,
+		"per_level_above_first": 10
+	},
+	"max_cost": {
+		"base": 45,
+		"per_level_above_first": 10
+	},
+	"anvil_cost": 4,
+	"slots": ["armor"]
+}

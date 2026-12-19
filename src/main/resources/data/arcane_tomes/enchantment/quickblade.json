@@ -1,0 +1,33 @@
+{
+	"description": {
+		"translate": "enchantment.arcane_tomes.quickblade"
+	},
+	"supported_items": "#minecraft:enchantable/melee_weapon",
+	"weight": 5,
+	"max_level": 3,
+	"min_cost": {
+		"base": 5,
+		"per_level_above_first": 10
+	},
+	"max_cost": {
+		"base": 45,
+		"per_level_above_first": 10
+	},
+	"anvil_cost": 3,
+	"primary_items": "#minecraft:enchantable/melee_weapon",
+	"slots": ["mainhand"],
+	"effects": {
+		"minecraft:attributes": [
+			{
+				"attribute": "minecraft:attack_speed",
+				"id": "minecraft:enchantment.arcane_tomes.quickblade",
+				"operation": "add_value",
+				"amount": {
+					"type": "minecraft:linear",
+					"base": 0.12,
+					"per_level_above_first": 0.08
+				}
+			}
+		]
+	}
+}
